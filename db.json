@@ -1,0 +1,1007 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "src": "Assets/eact.png",
+      "title": "React",
+      "instructor": "John Smith",
+      "duration": "6 Weeks",
+      "price": "₹2999",
+      "description": "This course teaches you how to build modern and scalable web applications using React. You will start by understanding the fundamentals of React such as components, JSX, and props, and then move on to advanced concepts like hooks, routing, and state management. By the end of the course, you will build real-world projects and understand how React is used in professional frontend development.",
+      "totalDuration": 9000,
+      "videos": [
+        {
+          "topic": "Introduction to React",
+          "url": "https://youtu.be/fppK7UbFyZs?si=F16EufpaAF1_YOC4",
+          "duration": 600
+        },
+        {
+          "topic": "JSX",
+          "url": "https://www.youtube.com/embed/7fCSyL4Hy8s",
+          "duration": 720
+        },
+        {
+          "topic": "Functional Components",
+          "url": "https://www.youtube.com/embed/K2DykCKfVvI",
+          "duration": 480
+        },
+        {
+          "topic": "Props",
+          "url": "https://www.youtube.com/embed/4ORd1nKBkk4",
+          "duration": 540
+        },
+        {
+          "topic": "State Management",
+          "url": "https://www.youtube.com/embed/icYJfJH-9JI",
+          "duration": 780
+        },
+        {
+          "topic": "React Hooks",
+          "url": "https://www.youtube.com/embed/4XL4dQj92mE",
+          "duration": 850
+        },
+        {
+          "topic": "useState",
+          "url": "https://www.youtube.com/embed/KJP1E-12mpU",
+          "duration": 600
+        },
+        {
+          "topic": "useEffect",
+          "url": "https://www.youtube.com/embed/tj7GPAXMh60",
+          "duration": 720
+        },
+        {
+          "topic": "Event Handling",
+          "url": "https://www.youtube.com/embed/J0_G8aMNfyo",
+          "duration": 540
+        },
+        {
+          "topic": "Conditional Rendering",
+          "url": "https://www.youtube.com/embed/Y0ZcCHrsPiE",
+          "duration": 480
+        },
+        {
+          "topic": "Lists and Keys",
+          "url": "https://www.youtube.com/embed/Q7mE-i6t8Ww",
+          "duration": 600
+        },
+        {
+          "topic": "Forms in React",
+          "url": "https://www.youtube.com/embed/JWqw2KrUeFU",
+          "duration": 890
+        },
+        {
+          "topic": "React Router",
+          "url": "https://www.youtube.com/embed/Law7lp7c5fQ",
+          "duration": 950
+        },
+        {
+          "topic": "API Integration",
+          "url": "https://www.youtube.com/embed/TL6W-fLySFE",
+          "duration": 810
+        },
+        {
+          "topic": "Project Development",
+          "url": "https://www.youtube.com/embed/a_7Z7C_JCyo",
+          "duration": 1440
+        }
+      ],
+      "topics": [
+        "Introduction to React",
+        "JSX",
+        "Functional Components",
+        "Props",
+        "State Management",
+        "React Hooks",
+        "useState",
+        "useEffect",
+        "Event Handling",
+        "Conditional Rendering",
+        "Lists and Keys",
+        "Forms in React",
+        "React Router",
+        "API Integration",
+        "Project Development"
+      ]
+    },
+    {
+      "id": "2",
+      "src": "Assets/JavaScript.jpg",
+      "title": "JavaScript",
+      "instructor": "David Miller",
+      "duration": "5 Weeks",
+      "price": "₹1999",
+      "description": "This course covers JavaScript from beginner to advanced level. You will learn the fundamentals of programming using JavaScript and gradually move towards modern ES6 features. The course focuses on building strong problem-solving skills and understanding how JavaScript works behind the scenes.",
+      "totalDuration": 8100,
+      "videos": [
+        {
+          "topic": "Variables and Data Types",
+          "url": "https://www.youtube.com/embed/Le0tTrwuwUw",
+          "duration": 540
+        },
+        {
+          "topic": "Operators",
+          "url": "https://www.youtube.com/embed/w9YwBKjRqFU",
+          "duration": 480
+        },
+        {
+          "topic": "Control Statements",
+          "url": "https://www.youtube.com/embed/4qX0-sP0t5Q",
+          "duration": 600
+        },
+        {
+          "topic": "Functions",
+          "url": "https://www.youtube.com/embed/FOD408a0EzU",
+          "duration": 720
+        },
+        {
+          "topic": "Arrays",
+          "url": "https://www.youtube.com/embed/prIiIvxXZQo",
+          "duration": 780
+        },
+        {
+          "topic": "Objects",
+          "url": "https://www.youtube.com/embed/napDjSLvqcs",
+          "duration": 840
+        },
+        {
+          "topic": "Loops",
+          "url": "https://www.youtube.com/embed/8aGhZQkoJ0Q",
+          "duration": 600
+        },
+        {
+          "topic": "DOM Manipulation",
+          "url": "https://www.youtube.com/embed/y17RuWkWdn8",
+          "duration": 900
+        },
+        {
+          "topic": "Event Handling",
+          "url": "https://www.youtube.com/embed/P9h2KuUIL4M",
+          "duration": 750
+        },
+        {
+          "topic": "ES6 Features",
+          "url": "https://www.youtube.com/embed/nZ1DMMjBWmU",
+          "duration": 920
+        },
+        {
+          "topic": "Arrow Functions",
+          "url": "https://www.youtube.com/embed/H0SLQ7ZH51c",
+          "duration": 540
+        },
+        {
+          "topic": "Promises",
+          "url": "https://www.youtube.com/embed/DHvZLI7Ec14",
+          "duration": 780
+        },
+        {
+          "topic": "Async/Await",
+          "url": "https://www.youtube.com/embed/V_Kr9OSfDeU",
+          "duration": 820
+        },
+        {
+          "topic": "Error Handling",
+          "url": "https://www.youtube.com/embed/mtl56fT_vP0",
+          "duration": 600
+        },
+        {
+          "topic": "Mini Projects",
+          "url": "https://www.youtube.com/embed/G8XF89th6LI",
+          "duration": 1320
+        }
+      ],
+      "topics": [
+        "Variables and Data Types",
+        "Operators",
+        "Control Statements",
+        "Functions",
+        "Arrays",
+        "Objects",
+        "Loops",
+        "DOM Manipulation",
+        "Event Handling",
+        "ES6 Features",
+        "Arrow Functions",
+        "Promises",
+        "Async/Await",
+        "Error Handling",
+        "Mini Projects"
+      ]
+    },
+    {
+      "id": "3",
+      "src": "Assets/HTML.jpg",
+      "title": "HTML",
+      "instructor": "Sarah Johnson",
+      "duration": "2 Weeks",
+      "price": "₹999",
+      "description": "This course introduces the structure of web pages using HTML. You will learn how to create well-structured webpages using semantic tags and best practices. It is the foundation for any web developer.",
+      "totalDuration": 7200,
+      "videos": [
+        {
+          "topic": "Introduction to HTML",
+          "url": "https://www.youtube.com/embed/qz0aGYrrlhU",
+          "duration": 480
+        },
+        {
+          "topic": "HTML Structure",
+          "url": "https://www.youtube.com/embed/8B0h8cBDvvo",
+          "duration": 540
+        },
+        {
+          "topic": "Headings and Paragraphs",
+          "url": "https://www.youtube.com/embed/3Z-2_h9Vau8",
+          "duration": 420
+        },
+        {
+          "topic": "Links and Images",
+          "url": "https://www.youtube.com/embed/hGx7F77eIOU",
+          "duration": 600
+        },
+        {
+          "topic": "Lists",
+          "url": "https://www.youtube.com/embed/1Ii4d4x9gf0",
+          "duration": 480
+        },
+        {
+          "topic": "Tables",
+          "url": "https://www.youtube.com/embed/j-4tMdjHLGs",
+          "duration": 560
+        },
+        {
+          "topic": "Forms",
+          "url": "https://www.youtube.com/embed/r-5lLqBfAAE",
+          "duration": 720
+        },
+        {
+          "topic": "Input Types",
+          "url": "https://www.youtube.com/embed/qjVELJzpN2M",
+          "duration": 640
+        },
+        {
+          "topic": "Semantic Tags",
+          "url": "https://www.youtube.com/embed/1cDZZWTIKVI",
+          "duration": 540
+        },
+        {
+          "topic": "Audio and Video",
+          "url": "https://www.youtube.com/embed/4Psi-oa_uUI",
+          "duration": 620
+        },
+        {
+          "topic": "HTML5 Features",
+          "url": "https://www.youtube.com/embed/LjLf4RmA9d4",
+          "duration": 700
+        },
+        {
+          "topic": "Accessibility",
+          "url": "https://www.youtube.com/embed/b5ON85XSMTE",
+          "duration": 580
+        },
+        {
+          "topic": "SEO Basics",
+          "url": "https://www.youtube.com/embed/SROV7Rgw_P8",
+          "duration": 480
+        },
+        {
+          "topic": "Project: Build a Webpage",
+          "url": "https://www.youtube.com/embed/zFZrkCIc2mE",
+          "duration": 1200
+        }
+      ],
+      "topics": [
+        "Introduction to HTML",
+        "HTML Structure",
+        "Headings and Paragraphs",
+        "Links and Images",
+        "Lists",
+        "Tables",
+        "Forms",
+        "Input Types",
+        "Semantic Tags",
+        "Audio and Video",
+        "HTML5 Features",
+        "Accessibility",
+        "SEO Basics",
+        "Project: Build a Webpage"
+      ]
+    },
+    {
+      "id": "4",
+      "src": "Assets/CSS.jpg",
+      "title": "CSS",
+      "instructor": "Emily Brown",
+      "duration": "3 Weeks",
+      "price": "₹1299",
+      "description": "Learn how to style and design beautiful websites using CSS. This course covers everything from basic styling to advanced layout techniques and responsive design.",
+      "totalDuration": 7800,
+      "videos": [
+        {
+          "topic": "CSS Selectors",
+          "url": "https://www.youtube.com/embed/l1mER1bV0N0",
+          "duration": 540
+        },
+        {
+          "topic": "Colors and Backgrounds",
+          "url": "https://www.youtube.com/embed/eVgUjTtduckU",
+          "duration": 480
+        },
+        {
+          "topic": "Box Model",
+          "url": "https://www.youtube.com/embed/rIO0XHjIZK8",
+          "duration": 600
+        },
+        {
+          "topic": "Typography",
+          "url": "https://www.youtube.com/embed/RNKSdVcIVp8",
+          "duration": 520
+        },
+        {
+          "topic": "Flexbox",
+          "url": "https://www.youtube.com/embed/fYq5PXgSsbE",
+          "duration": 780
+        },
+        {
+          "topic": "Grid Layout",
+          "url": "https://www.youtube.com/embed/p4Ith3FS31o",
+          "duration": 840
+        },
+        {
+          "topic": "Responsive Design",
+          "url": "https://www.youtube.com/embed/srvUrASNj0s",
+          "duration": 720
+        },
+        {
+          "topic": "Media Queries",
+          "url": "https://www.youtube.com/embed/yF4y-b1yCXM",
+          "duration": 640
+        },
+        {
+          "topic": "CSS Animations",
+          "url": "https://www.youtube.com/embed/jgSQleYkcPk",
+          "duration": 700
+        },
+        {
+          "topic": "Transitions",
+          "url": "https://www.youtube.com/embed/YsKVfM9TQpI",
+          "duration": 580
+        },
+        {
+          "topic": "Hover Effects",
+          "url": "https://www.youtube.com/embed/a5ZRNQH6UY0",
+          "duration": 500
+        },
+        {
+          "topic": "Positioning",
+          "url": "https://www.youtube.com/embed/0PV3vJwPWKE",
+          "duration": 680
+        },
+        {
+          "topic": "Z-index",
+          "url": "https://www.youtube.com/embed/1yUsFuFtX-Q",
+          "duration": 420
+        },
+        {
+          "topic": "Project: Responsive Website",
+          "url": "https://www.youtube.com/embed/aTPG8WZHa-I",
+          "duration": 1320
+        }
+      ],
+      "topics": [
+        "CSS Selectors",
+        "Colors and Backgrounds",
+        "Box Model",
+        "Typography",
+        "Flexbox",
+        "Grid Layout",
+        "Responsive Design",
+        "Media Queries",
+        "CSS Animations",
+        "Transitions",
+        "Hover Effects",
+        "Positioning",
+        "Z-index",
+        "Project: Responsive Website"
+      ]
+    },
+    {
+      "id": "5",
+      "src": "Assets/Nodejs.jpg",
+      "title": "Node.js",
+      "instructor": "Michael Lee",
+      "duration": "5 Weeks",
+      "price": "₹2499",
+      "description": "This course focuses on backend development using Node.js. You will learn how to build server-side applications, create APIs, and connect databases.",
+      "totalDuration": 10260,
+      "videos": [
+        {
+          "topic": "Introduction to Node.js",
+          "url": "https://www.youtube.com/embed/ENrzD6iR_d0",
+          "duration": 600
+        },
+        {
+          "topic": "Node Modules",
+          "url": "https://www.youtube.com/embed/pLhzomtXp00",
+          "duration": 540
+        },
+        {
+          "topic": "File System",
+          "url": "https://www.youtube.com/embed/4Gtwtm1pflw",
+          "duration": 720
+        },
+        {
+          "topic": "NPM",
+          "url": "https://www.youtube.com/embed/P3aKRdUyr0s",
+          "duration": 480
+        },
+        {
+          "topic": "Event Loop",
+          "url": "https://www.youtube.com/embed/8aGhZQkoJ0Q",
+          "duration": 840
+        },
+        {
+          "topic": "Creating Servers",
+          "url": "https://www.youtube.com/embed/VShtPwESmak",
+          "duration": 720
+        },
+        {
+          "topic": "Express Framework",
+          "url": "https://www.youtube.com/embed/SccSCuHhOw0",
+          "duration": 900
+        },
+        {
+          "topic": "REST APIs",
+          "url": "https://www.youtube.com/embed/l8WPWK9mS5M",
+          "duration": 1020
+        },
+        {
+          "topic": "Middleware",
+          "url": "https://www.youtube.com/embed/lQlQqVMHe5Q",
+          "duration": 780
+        },
+        {
+          "topic": "Authentication",
+          "url": "https://www.youtube.com/embed/Ud5xKCYQTjM",
+          "duration": 900
+        },
+        {
+          "topic": "Environment Variables",
+          "url": "https://www.youtube.com/embed/17UVtl7EVuo",
+          "duration": 480
+        },
+        {
+          "topic": "Error Handling",
+          "url": "https://www.youtube.com/embed/6K1tFPR8X2w",
+          "duration": 600
+        },
+        {
+          "topic": "Connecting Databases",
+          "url": "https://www.youtube.com/embed/weHDz1yVb0E",
+          "duration": 960
+        },
+        {
+          "topic": "Project: REST API",
+          "url": "https://www.youtube.com/embed/a_7Z7C_JCyo",
+          "duration": 1200
+        }
+      ],
+      "topics": [
+        "Introduction to Node.js",
+        "Node Modules",
+        "File System",
+        "NPM",
+        "Event Loop",
+        "Creating Servers",
+        "Express Framework",
+        "REST APIs",
+        "Middleware",
+        "Authentication",
+        "Environment Variables",
+        "Error Handling",
+        "Connecting Databases",
+        "Project: REST API"
+      ]
+    },
+    {
+      "id": "6",
+      "src": "Assets/Expressjs.jpg",
+      "title": "Express.js",
+      "instructor": "Daniel Wilson",
+      "duration": "3 Weeks",
+      "price": "₹1999",
+      "description": "Express.js is one of the most popular backend frameworks for Node.js. This course teaches you how to build scalable APIs and web applications using Express.",
+      "totalDuration": 7260,
+      "videos": [
+        {
+          "topic": "Express Introduction",
+          "url": "https://www.youtube.com/embed/SccSCuHhOw0",
+          "duration": 540
+        },
+        {
+          "topic": "Routing",
+          "url": "https://www.youtube.com/embed/qwfE7-t6goU",
+          "duration": 720
+        },
+        {
+          "topic": "Middleware",
+          "url": "https://www.youtube.com/embed/lQlQqVMHe5Q",
+          "duration": 600
+        },
+        {
+          "topic": "Handling Requests",
+          "url": "https://www.youtube.com/embed/4ecwbIDW4fE",
+          "duration": 480
+        },
+        {
+          "topic": "Handling Responses",
+          "url": "https://www.youtube.com/embed/4ecwbIDW4fE",
+          "duration": 480
+        },
+        {
+          "topic": "REST API Development",
+          "url": "https://www.youtube.com/embed/l8WPWK9mS5M",
+          "duration": 900
+        },
+        {
+          "topic": "Authentication",
+          "url": "https://www.youtube.com/embed/Ud5xKCYQTjM",
+          "duration": 720
+        },
+        {
+          "topic": "Error Handling",
+          "url": "https://www.youtube.com/embed/6K1tFPR8X2w",
+          "duration": 540
+        },
+        {
+          "topic": "Connecting MongoDB",
+          "url": "https://www.youtube.com/embed/weHDz1yVb0E",
+          "duration": 840
+        },
+        {
+          "topic": "API Testing",
+          "url": "https://www.youtube.com/embed/FjlZZZ3UVJY",
+          "duration": 600
+        },
+        {
+          "topic": "Project: Backend Application",
+          "url": "https://www.youtube.com/embed/a_7Z7C_JCyo",
+          "duration": 1200
+        }
+      ],
+      "topics": [
+        "Express Introduction",
+        "Routing",
+        "Middleware",
+        "Handling Requests",
+        "Handling Responses",
+        "REST API Development",
+        "Authentication",
+        "Error Handling",
+        "Connecting MongoDB",
+        "API Testing",
+        "Project: Backend Application"
+      ]
+    },
+    {
+      "id": "7",
+      "src": "Assets/MongoDB.jpg",
+      "title": "MongoDB",
+      "instructor": "Sophia Taylor",
+      "duration": "4 Weeks",
+      "price": "₹2299",
+      "description": "Learn MongoDB, a powerful NoSQL database widely used in modern web applications. You will learn how to store, retrieve, and manage data efficiently.",
+      "totalDuration": 7620,
+      "videos": [
+        {
+          "topic": "Introduction to NoSQL",
+          "url": "https://www.youtube.com/embed/qOADtMf4Jv0",
+          "duration": 480
+        },
+        {
+          "topic": "MongoDB Installation",
+          "url": "https://www.youtube.com/embed/xnrHIflWWEI",
+          "duration": 420
+        },
+        {
+          "topic": "Collections and Documents",
+          "url": "https://www.youtube.com/embed/9JSG50OduiM",
+          "duration": 600
+        },
+        {
+          "topic": "CRUD Operations",
+          "url": "https://www.youtube.com/embed/pWbMrx5rVBE",
+          "duration": 780
+        },
+        {
+          "topic": "Indexes",
+          "url": "https://www.youtube.com/embed/88V-_G_z5Jk",
+          "duration": 540
+        },
+        {
+          "topic": "Aggregation",
+          "url": "https://www.youtube.com/embed/nOaUlWrvtlE",
+          "duration": 900
+        },
+        {
+          "topic": "Data Modeling",
+          "url": "https://www.youtube.com/embed/ddzAP_KxdEk",
+          "duration": 720
+        },
+        {
+          "topic": "MongoDB Atlas",
+          "url": "https://www.youtube.com/embed/h2F0W1KUeQ4",
+          "duration": 600
+        },
+        {
+          "topic": "Mongoose",
+          "url": "https://www.youtube.com/embed/DZBGEVgL2eE",
+          "duration": 840
+        },
+        {
+          "topic": "Security",
+          "url": "https://www.youtube.com/embed/s6wRzfJhgKc",
+          "duration": 540
+        },
+        {
+          "topic": "Project: Database Integration",
+          "url": "https://www.youtube.com/embed/e_EsrG7ysrI",
+          "duration": 1200
+        }
+      ],
+      "topics": [
+        "Introduction to NoSQL",
+        "MongoDB Installation",
+        "Collections and Documents",
+        "CRUD Operations",
+        "Indexes",
+        "Aggregation",
+        "Data Modeling",
+        "MongoDB Atlas",
+        "Mongoose",
+        "Security",
+        "Project: Database Integration"
+      ]
+    },
+    {
+      "id": "8",
+      "src": "Assets/TypeScript.jpg",
+      "title": "TypeScript",
+      "instructor": "James Anderson",
+      "duration": "4 Weeks",
+      "price": "₹2199",
+      "description": "TypeScript enhances JavaScript by adding static typing. This course will help you write cleaner and more scalable code for large applications.",
+      "totalDuration": 6660,
+      "videos": [
+        {
+          "topic": "TypeScript Basics",
+          "url": "https://www.youtube.com/embed/d56mG7DQqqM",
+          "duration": 540
+        },
+        {
+          "topic": "Types",
+          "url": "https://www.youtube.com/embed/Z1xSMrP2XwE",
+          "duration": 600
+        },
+        {
+          "topic": "Interfaces",
+          "url": "https://www.youtube.com/embed/S02pFJLrgqQ",
+          "duration": 720
+        },
+        {
+          "topic": "Classes",
+          "url": "https://www.youtube.com/embed/q6hK4h9rvKw",
+          "duration": 540
+        },
+        {
+          "topic": "Generics",
+          "url": "https://www.youtube.com/embed/J4TkLPPU9XY",
+          "duration": 720
+        },
+        {
+          "topic": "Modules",
+          "url": "https://www.youtube.com/embed/I93CAvNRDWE",
+          "duration": 480
+        },
+        {
+          "topic": "Decorators",
+          "url": "https://www.youtube.com/embed/PL5ONeUZQ4o",
+          "duration": 600
+        },
+        {
+          "topic": "Type Inference",
+          "url": "https://www.youtube.com/embed/j6rJXjNPFj0",
+          "duration": 480
+        },
+        {
+          "topic": "Error Handling",
+          "url": "https://www.youtube.com/embed/35L5XjNtlUo",
+          "duration": 420
+        },
+        {
+          "topic": "TypeScript with React",
+          "url": "https://www.youtube.com/embed/qKnFEXXvVC4",
+          "duration": 900
+        },
+        {
+          "topic": "Project: Typed Application",
+          "url": "https://www.youtube.com/embed/rHXcQOJKqrg",
+          "duration": 1080
+        }
+      ],
+      "topics": [
+        "TypeScript Basics",
+        "Types",
+        "Interfaces",
+        "Classes",
+        "Generics",
+        "Modules",
+        "Decorators",
+        "Type Inference",
+        "Error Handling",
+        "TypeScript with React",
+        "Project: Typed Application"
+      ]
+    },
+    {
+      "id": "9",
+      "src": "Assets/Nextjs.jpg",
+      "title": "Next.js",
+      "instructor": "Olivia Thomas",
+      "duration": "5 Weeks",
+      "price": "₹2799",
+      "description": "Next.js is a powerful React framework used for building production-ready applications. This course teaches server-side rendering and advanced optimization techniques.",
+      "totalDuration": 8280,
+      "videos": [
+        {
+          "topic": "Next.js Introduction",
+          "url": "https://www.youtube.com/embed/9P8mABNbHf4",
+          "duration": 540
+        },
+        {
+          "topic": "Routing",
+          "url": "https://www.youtube.com/embed/TF_cqcNCMVc",
+          "duration": 720
+        },
+        {
+          "topic": "Server-side Rendering",
+          "url": "https://www.youtube.com/embed/2NC_r-Fsv00",
+          "duration": 900
+        },
+        {
+          "topic": "Static Generation",
+          "url": "https://www.youtube.com/embed/TTvlq2VJ9G8",
+          "duration": 780
+        },
+        {
+          "topic": "API Routes",
+          "url": "https://www.youtube.com/embed/K_VGlDjdh5g",
+          "duration": 600
+        },
+        {
+          "topic": "Image Optimization",
+          "url": "https://www.youtube.com/embed/5Uh5dBrHNWQ",
+          "duration": 540
+        },
+        {
+          "topic": "Authentication",
+          "url": "https://www.youtube.com/embed/pgaIHvVyXKE",
+          "duration": 720
+        },
+        {
+          "topic": "Deployment",
+          "url": "https://www.youtube.com/embed/zsEMEK-8W6E",
+          "duration": 840
+        },
+        {
+          "topic": "Project: Full Stack App",
+          "url": "https://www.youtube.com/embed/0fONkNxWay8",
+          "duration": 1620
+        }
+      ],
+      "topics": [
+        "Next.js Introduction",
+        "Routing",
+        "Server-side Rendering",
+        "Static Generation",
+        "API Routes",
+        "Image Optimization",
+        "Authentication",
+        "Deployment",
+        "Project: Full Stack App"
+      ]
+    },
+    {
+      "id": "10",
+      "src": "Assets/Redux.jpg",
+      "title": "Redux",
+      "instructor": "William Harris",
+      "duration": "3 Weeks",
+      "price": "₹1899",
+      "description": "Redux is used for managing application state in large React applications. Learn how to organize and maintain complex state logic efficiently.",
+      "totalDuration": 5400,
+      "videos": [
+        {
+          "topic": "Redux Basics",
+          "url": "https://www.youtube.com/embed/iBUJVy8phqw",
+          "duration": 540
+        },
+        {
+          "topic": "Store",
+          "url": "https://www.youtube.com/embed/HTLaZu_d7pE",
+          "duration": 480
+        },
+        {
+          "topic": "Actions",
+          "url": "https://www.youtube.com/embed/K0FKBR1sG-8",
+          "duration": 420
+        },
+        {
+          "topic": "Reducers",
+          "url": "https://www.youtube.com/embed/5cKJB3VzvDI",
+          "duration": 600
+        },
+        {
+          "topic": "Middleware",
+          "url": "https://www.youtube.com/embed/W3RYm9IBjJo",
+          "duration": 540
+        },
+        {
+          "topic": "Redux Toolkit",
+          "url": "https://www.youtube.com/embed/jmfVUxMOVd0",
+          "duration": 720
+        },
+        {
+          "topic": "Async Operations",
+          "url": "https://www.youtube.com/embed/0u06aCN5DjI",
+          "duration": 600
+        },
+        {
+          "topic": "Project Integration",
+          "url": "https://www.youtube.com/embed/L16z7VQgksk",
+          "duration": 900
+        }
+      ],
+      "topics": [
+        "Redux Basics",
+        "Store",
+        "Actions",
+        "Reducers",
+        "Middleware",
+        "Redux Toolkit",
+        "Async Operations",
+        "Project Integration"
+      ]
+    },
+    {
+      "id": "11",
+      "src": "Assets/Git.jpg",
+      "title": "Git",
+      "instructor": "Benjamin Clark",
+      "duration": "2 Weeks",
+      "price": "₹899",
+      "description": "Git is a version control system used by developers worldwide. Learn how to track changes and collaborate on projects.",
+      "totalDuration": 3600,
+      "topics": [
+        "Git Installation",
+        "Repositories",
+        "Commit",
+        "Branching",
+        "Merging",
+        "Conflict Resolution",
+        "Git Workflow",
+        "Project Collaboration"
+      ]
+    },
+    {
+      "id": "12",
+      "src": "Assets/GitHub.jpg",
+      "title": "GitHub",
+      "instructor": "Ava Martin",
+      "duration": "2 Weeks",
+      "price": "₹899",
+      "description": "GitHub is a platform for hosting code repositories. Learn how to collaborate with teams and manage projects effectively.",
+      "totalDuration": 3600,
+      "topics": [
+        "Repositories",
+        "Pull Requests",
+        "Issues",
+        "Forking",
+        "Actions",
+        "Project Boards",
+        "Collaboration"
+      ]
+    },
+    {
+      "id": "13",
+      "src": "Assets/Python.jpg",
+      "title": "Python",
+      "instructor": "Ethan Walker",
+      "duration": "6 Weeks",
+      "price": "₹2499",
+      "description": "Learn Python programming from beginner to advanced level and build powerful applications.",
+      "totalDuration": 10800,
+      "topics": [
+        "Python Basics",
+        "Variables",
+        "Loops",
+        "Functions",
+        "Lists",
+        "Dictionaries",
+        "OOP",
+        "Modules",
+        "File Handling",
+        "Project"
+      ]
+    },
+    {
+      "id": "14",
+      "src": "Assets/Django.jpg",
+      "title": "Django",
+      "instructor": "Charlotte Hall",
+      "duration": "7 Weeks",
+      "price": "₹2999",
+      "description": "Master Django web development and understand the Model-View-Template architecture used in enterprise applications.",
+      "totalDuration": 12600,
+      "topics": [
+        "Django Basics",
+        "Models",
+        "Views",
+        "Templates",
+        "URLs",
+        "Forms",
+        "Authentication",
+        "Deployment",
+        "Project"
+      ]
+    },
+    {
+      "id": "15",
+      "src": "Assets/MySQL.jpg",
+      "title": "MySQL",
+      "instructor": "Lucas Young",
+      "duration": "3 Weeks",
+      "price": "₹1499",
+      "description": "Learn how to manage and query relational databases using SQL.",
+      "totalDuration": 6300,
+      "topics": [
+        "Database Basics",
+        "SELECT",
+        "INSERT",
+        "UPDATE",
+        "DELETE",
+        "JOIN",
+        "GROUP BY",
+        "Indexes",
+        "Transactions",
+        "Project"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "62c9",
+      "name": "ME",
+      "email": "me@gmail",
+      "password": "48690",
+      "mobile": "123",
+      "joinDate": "2026-03-08T10:27:57.099Z"
+    },
+    {
+      "id": "f423",
+      "name": "srujana",
+      "email": "srujana@gmail.com",
+      "password": "1537248",
+      "mobile": "6265",
+      "joinDate": "2026-03-08T11:29:22.611Z"
+    },
+    {
+      "id": "7ccf",
+      "name": "Faiz",
+      "email": "faiz@faiz.com",
+      "password": "1450576449",
+      "mobile": "152463",
+      "joinDate": "2026-03-08T20:08:57.403Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
